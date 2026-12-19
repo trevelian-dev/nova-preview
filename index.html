@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nova Mechanical | Project Portfolio</title>
+<meta name="description" content="Project portfolio of Nova Mechanical, a commercial and industrial HVAC/R contractor in Oak Creek, Wisconsin.">
+<link rel="icon" href="img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121212;--paper:#f3f2ef;--white:#fff;--red:#e11d24;--red2:#b5121a;--muted:#5d5d5a;--line:#dcdad4;--dline:#2e2e2e;--ease:cubic-bezier(.2,.7,.1,1);--max:1280px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-stretch:85%;font-weight:800;line-height:.98;letter-spacing:-.01em;margin:0;text-transform:uppercase;text-wrap:balance}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:24px}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--red)}
+.eyebrow::before{content:"";width:22px;height:3px;background:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.04em;text-transform:uppercase;border:2px solid transparent;transition:background .25s,color .25s,transform .25s var(--ease);cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}
+.btn-line{border-color:currentColor;background:transparent;color:inherit}.btn-line:hover{background:#fff;color:var(--ink);border-color:#fff}
+.btn svg{width:18px;height:18px}
+
+.pv{background:var(--ink);color:#bdbdb8;text-align:center;padding:9px 16px;font-size:12px}.pv b{color:#fff;font-weight:600}
+
+nav{position:sticky;top:0;z-index:50;background:rgba(243,242,239,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+nav .logo img{height:32px;width:auto}
+nav .r{display:flex;align-items:center;gap:26px}
+nav .r>a.t{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+nav .r>a.t:hover{color:var(--red)}
+.navcall{display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:11px 16px;font-weight:700;font-size:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(225,29,36,.7)}70%{box-shadow:0 0 0 9px rgba(225,29,36,0)}100%{box-shadow:0 0 0 0 rgba(225,29,36,0)}}
+
+/* category rail */
+.rail{position:sticky;top:70px;z-index:40;background:var(--ink);border-bottom:1px solid #000}
+.rail .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:10px}
+.rail .wrap::-webkit-scrollbar{display:none}
+.rail a{flex:none;color:#bdbdb8;text-decoration:none;padding:8px 13px;border:1px solid transparent;white-space:nowrap}
+.rail a:hover{color:#fff}
+.rail a.on{color:#fff;border-color:var(--red);background:rgba(225,29,36,.14)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#0b0b0b;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6;transform:scale(1.06);animation:zoom 14s var(--ease) forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.85)),linear-gradient(90deg,rgba(0,0,0,.55),transparent 65%)}
+.hero .wrap{position:relative;z-index:2;padding-block:150px 60px}
+.hero h1{font-size:clamp(48px,8.6vw,128px);max-width:11ch;margin-top:18px}
+.hero h1 span{color:var(--red)}
+.hero p{max-width:560px;font-size:19px;color:#e2e2de;margin:26px 0 34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.idx{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:1px solid rgba(255,255,255,.22)}
+.idx a{display:flex;gap:12px;align-items:baseline;padding:16px 16px 12px 0;text-decoration:none;color:#d6d6d1;border-bottom:1px solid rgba(255,255,255,.1);transition:color .2s}
+.idx a:hover{color:#fff}.idx a span{color:var(--red)}
+.idx a b{font-weight:700;text-transform:uppercase;font-stretch:85%;font-size:17px;letter-spacing:.01em}
+
+/* category blocks */
+.cat{padding-block:96px;border-bottom:1px solid var(--line)}
+.cat:nth-of-type(even){background:var(--white)}
+.cat-h{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:end;margin-bottom:40px}
+.cat-h .num{font:800 clamp(64px,8vw,120px)/0.8 Archivo,sans-serif;font-stretch:75%;color:var(--red)}
+.cat-h h2{font-size:clamp(36px,4.8vw,66px)}
+.cat-h p{margin:12px 0 0;color:var(--muted);max-width:640px;font-size:17.5px}
+.cat-h .cnt{color:var(--muted);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.pc{grid-column:span 6;position:relative;overflow:hidden;background:#000;min-height:440px;display:flex;align-items:flex-end;text-align:left;border:0;padding:0;cursor:pointer;color:#fff;font:inherit}
+.grid.n1 .pc{grid-column:span 12;min-height:520px}
+.grid.n3 .pc:first-child{grid-column:span 12;min-height:500px}
+.grid.n4 .pc{grid-column:span 6}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85;transition:transform 1.3s var(--ease),opacity .6s}
+.pc:hover img,.pc:focus-visible img{transform:scale(1.05);opacity:.65}
+.pc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.88))}
+.pc .in{position:relative;z-index:2;padding:26px 28px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.pc .tag{display:inline-block;background:var(--red);padding:5px 9px;margin-bottom:12px}
+.pc h3{font-size:clamp(26px,2.6vw,36px)}
+.pc .sub{color:#cfcfca;margin-top:8px;font-size:15px}
+.pc .go{flex:none;width:52px;height:52px;border:1.5px solid rgba(255,255,255,.6);display:grid;place-items:center;transition:background .3s,border-color .3s}
+.pc:hover .go{background:var(--red);border-color:var(--red)}
+.pc .go svg{width:20px;height:20px}
+.pc:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* modal */
+dialog{border:0;padding:0;max-width:min(1100px,94vw);width:100%;max-height:92vh;background:var(--white);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(4px)}
+.md{display:grid;grid-template-columns:1.2fr 1fr}
+.md .ph{position:relative;min-height:520px;background:#000}
+.md .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.md .tx{padding:42px 40px;overflow:auto;max-height:92vh}
+.md h3{font-size:clamp(30px,3vw,44px);margin:14px 0 18px}
+.md p{color:var(--muted);margin:0 0 20px}
+.md dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:0 0 26px;border-top:1px solid var(--line)}
+.md dt,.md dd{padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.md dt{padding-right:22px;color:var(--muted)}
+.md dd{font-weight:600}
+.md .ph-note{font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;margin-bottom:22px}
+.md .ph-note::before{content:"";width:7px;height:7px;background:var(--red);flex:none}
+.x{position:absolute;top:14px;right:14px;z-index:3;width:46px;height:46px;border:0;background:var(--ink);color:#fff;font-size:24px;cursor:pointer}
+.mnav{display:flex;gap:10px;flex-wrap:wrap}
+
+/* contact */
+.dark{background:var(--ink);color:#fff}
+.ct{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;padding-block:110px}
+.ct h2{font-size:clamp(40px,5vw,72px);margin:14px 0 22px}
+.lines{display:grid;gap:22px;margin-top:34px}
+.lines div{border-top:1px solid var(--dline);padding-top:14px}
+.lines span{color:#8f8f8a;display:block;margin-bottom:4px}
+.lines a,.lines p{font-size:20px;font-weight:700;margin:0;text-decoration:none}
+form{background:#1b1b1b;border:1px solid var(--dline);padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+form .full{grid-column:1/-1}
+label{display:grid;gap:7px;font-size:12px;color:#a9a9a4}
+input,select,textarea{font:inherit;font-size:16px;color:#fff;background:#111;border:1px solid #333;padding:13px 14px;border-radius:0;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--red)}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-content:center;border:0}
+.fnote{font-size:13px;color:#8f8f8a;margin:0}
+
+footer{background:#0b0b0b;color:#8f8f8a;padding-block:44px 100px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:34px;width:auto}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .idx{grid-template-columns:1fr 1fr}
+  .cat-h{grid-template-columns:auto 1fr}.cat-h .cnt{display:none}
+  .ct,.md{grid-template-columns:1fr}
+  .md .ph{min-height:300px}
+  .pc{min-height:380px}
+}
+@media (max-width:640px){
+  body{font-size:16px}.wrap{padding-inline:18px}
+  html{scroll-padding-top:120px}
+  nav .wrap{height:62px}nav .logo img{height:26px}
+  nav .r>a.t{display:none}.navcall{padding:10px 12px;font-size:13px}
+  .rail{top:62px}
+  .hero .wrap{padding-block:100px 36px}.hero p{font-size:17px}
+  .idx{grid-template-columns:1fr;margin-top:44px}
+  .cat{padding-block:70px}
+  .cat-h{grid-template-columns:1fr;gap:6px}.cat-h .num{font-size:64px}
+  .grid .pc,.grid.n1 .pc,.grid.n3 .pc:first-child,.grid.n4 .pc{grid-column:span 12;min-height:340px}
+  .pc .in{padding:20px}
+  .md .tx{padding:28px 22px}
+  .ct{padding-block:76px}
+  form{grid-template-columns:1fr;padding:24px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--ink)}
+  .mbar a{padding:16px;text-align:center;font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:14px;text-decoration:none;color:#fff}
+  .mbar a:last-child{background:var(--red)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="pv mono"><b>Preview</b> made for Nova Mechanical. The project photos and details are samples until your real jobs go in.</div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Nova Mechanical"><img src="img/logo.png" alt="Nova Mechanical"></a>
+    <div class="r">
+      <a class="t" href="#portfolio">Portfolio</a>
+      <a class="t" href="#contact">Contact</a>
+      <a class="navcall" href="tel:+14146287196"><span class="dot"></span>(414) 628-7196</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img src="img/hero.jpg" alt="Commercial rooftop HVAC units at dusk">
+  <div class="wrap">
+    <div class="eyebrow mono">Project portfolio · Oak Creek, WI</div>
+    <h1>The work <span>speaks</span> for itself.</h1>
+    <p>Commercial and industrial HVAC/R and mechanical systems across Southeastern Wisconsin. Browse the work by system type.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#portfolio">View the portfolio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="btn btn-line" href="#contact">Discuss a project</a>
+    </div>
+    <div class="idx" id="idx"></div>
+  </div>
+</header>
+
+<div class="rail" id="portfolio"><div class="wrap mono" id="rail"></div></div>
+
+<main id="cats"></main>
+
+<section class="dark" id="contact">
+  <div class="wrap ct">
+    <div class="rv">
+      <div class="eyebrow mono">Contact</div>
+      <h2>Have a project in mind?</h2>
+      <p style="color:#a9a9a4;max-width:440px">Send the details on your building and system, and our team will get back to you promptly.</p>
+      <div class="lines">
+        <div><span class="mono">Phone, 24/7 emergency</span><a href="tel:+14146287196">(414) 628-7196</a></div>
+        <div><span class="mono">Email</span><a href="mailto:info@novamechanicalwi.com">info@novamechanicalwi.com</a></div>
+        <div><span class="mono">Address</span><p>928 E Rawson Ave, Suite B<br>Oak Creek, WI 53154</p></div>
+      </div>
+    </div>
+    <form class="rv" id="bid">
+      <label class="mono">Company<input name="company" autocomplete="organization" required></label>
+      <label class="mono">Your name<input name="name" autocomplete="name" required></label>
+      <label class="mono">Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label class="mono">Email<input name="email" type="email" autocomplete="email"></label>
+      <label class="mono full">System<select name="system" id="sys"></select></label>
+      <label class="mono full">Project details<textarea name="details" placeholder="Building type, equipment, what you need"></textarea></label>
+      <button class="btn btn-red full" type="submit">Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="fnote full">Emergency? Call (414) 628-7196.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="img/logo-white.png" alt="Nova Mechanical"><span>928 E Rawson Ave, Suite B, Oak Creek, WI 53154 · <a href="tel:+14146287196">(414) 628-7196</a></span><span>&copy; 2026 Nova Mechanical</span></div></footer>
+
+<div class="mbar"><a href="tel:+14146287196">Call</a><a href="#contact">Contact</a></div>
+
+<dialog id="dlg" aria-label="Project details"><button class="x" id="x" aria-label="Close">&times;</button><div class="md"><div class="ph"><img id="d-img" alt=""></div><div class="tx">
+  <span class="mono" id="d-cat" style="color:var(--red)"></span>
+  <h3 id="d-title"></h3>
+  <p id="d-desc"></p>
+  <dl id="d-dl"></dl>
+  <div class="ph-note mono">Placeholder. Real photos, location and scope from your job go here.</div>
+  <div class="mnav"><button class="btn btn-line" id="prev" style="color:var(--ink)">Previous</button><button class="btn btn-red" id="next">Next project</button></div>
+</div></div></dialog>
+
+<script>
+// Service names and descriptions are Nova Mechanical's own wording from novamechanicalwi.com.
+const CATS=[
+ {id:'hvac',name:'HVAC',desc:'Heating, ventilation, and air conditioning installation, replacement, and service for commercial and industrial facilities.',p:[
+  {t:'Rooftop unit replacement',img:'crane',sub:'Commercial building',fac:'Commercial',scope:'Remove and replace rooftop units, curb adapters, gas and electrical, startup',sys:'Packaged rooftop units',d:'Old rooftop equipment swapped out with new units, lifted, set, connected and started up.'},
+  {t:'Ductless split systems',img:'split',sub:'Office building',fac:'Office',scope:'Condensers, indoor heads, line sets and covers',sys:'Ductless split systems',d:'Targeted cooling and heating for spaces the main system does not reach.'},
+  {t:'Make-up air and exhaust',img:'mua',sub:'Commercial roof',fac:'Commercial',scope:'Make-up air unit, exhaust fans, curbs and ductwork',sys:'Make-up air, exhaust',d:'Balanced ventilation so the building breathes the way it was designed to.'}]},
+ {id:'refrigeration',name:'Refrigeration',desc:'Commercial refrigeration systems including installation, repair, and ongoing maintenance.',p:[
+  {t:'Condensing unit rack',img:'refrig',sub:'Restaurant',fac:'Food service',scope:'Condensing units, steel rack, insulated line sets, disconnects',sys:'Remote condensing units',d:'Outdoor condensing units mounted and piped for a restaurant cooler and freezer.'},
+  {t:'Walk-in freezer',img:'walkin',sub:'Food service',fac:'Food service',scope:'Evaporator coils, controls, refrigerant circuit',sys:'Walk-in freezer',d:'Holding temperature in a walk-in freezer where product loss is not an option.'}]},
+ {id:'hydronic',name:'Hydronic systems',desc:'Hot water heating, chilled water, steam, and radiant system installation and service.',p:[
+  {t:'Hot water boiler plant',img:'boiler',sub:'Commercial facility',fac:'Commercial',scope:'Boilers, pumps, piping, venting and controls',sys:'Hot water heating',d:'A boiler room built clean, labeled and serviceable.'},
+  {t:'Chilled water loop',img:'chiller',sub:'Industrial facility',fac:'Industrial',scope:'Chilled water piping, valves, gauges, pumps',sys:'Chilled water',d:'Chilled water distribution for process and comfort cooling.'},
+  {t:'Steam system',img:'steam',sub:'Older commercial building',fac:'Commercial',scope:'Steam boiler, piping, valves and insulation',sys:'Steam',d:'Keeping an older building\'s steam system safe and reliable.'},
+  {t:'Radiant floor heat',img:'radiant',sub:'Warehouse',fac:'Warehouse',scope:'Radiant tubing loops, manifolds, before the pour',sys:'Radiant',d:'In-floor radiant heat laid out ahead of the concrete pour.'}]},
+ {id:'installation',name:'Equipment installation',desc:'Custom equipment installations and full system replacements for new construction and retrofit projects.',p:[
+  {t:'New construction mechanical',img:'newbuild',sub:'New commercial building',fac:'New construction',scope:'Equipment, ductwork coordination, startup',sys:'Full mechanical',d:'Mechanical installed on schedule alongside the rest of the build.'},
+  {t:'Retrofit replacement',img:'retrofit',sub:'Existing building',fac:'Retrofit',scope:'Remove old equipment, new furnace and air handler, plenum and gas',sys:'Heating and air handling',d:'Old equipment out, new equipment in, fitted to an existing building.'},
+  {t:'Air handling unit',img:'ahu',sub:'Mechanical penthouse',fac:'Commercial',scope:'Air handler set, duct connections, startup',sys:'Air handling',d:'A large air handler installed and tied into the building\'s ductwork.'}]},
+ {id:'preventive',name:'Preventive maintenance',desc:'Scheduled maintenance programs designed to keep your systems running efficiently and extend equipment life.',p:[
+  {t:'Air handler maintenance',img:'pm',sub:'Commercial facility',fac:'Commercial',scope:'Filters, coils, belts, inspection',sys:'Air handling',d:'Routine service that keeps air moving and equipment lasting longer.'},
+  {t:'Rooftop unit service',img:'tech',sub:'Commercial roof',fac:'Commercial',scope:'Seasonal inspection, gauges, controls',sys:'Rooftop units',d:'Seasonal checks that catch problems before they become failures.'}]},
+ {id:'service',name:'Service agreements',desc:'Ongoing service contracts tailored to your facility\'s needs, ensuring consistent uptime and performance.',p:[
+  {t:'Restaurant kitchen ventilation',img:'kitchen',sub:'Restaurant',fac:'Food service',scope:'Ongoing service on hood exhaust and make-up air',sys:'Kitchen ventilation',d:'A service contract built around a kitchen that cannot shut down.'}]},
+ {id:'maintenance',name:'Maintenance agreements',desc:'Structured maintenance plans covering all makes and models with priority scheduling for contract customers.',p:[
+  {t:'Multi-system facility plan',img:'detail',sub:'Commercial facility',fac:'Commercial',scope:'All makes and models, scheduled visits, priority scheduling',sys:'HVAC and refrigeration',d:'One plan covering every system in the building, with priority when something breaks.'}]},
+ {id:'emergency',name:'Emergency service',desc:'24/7 emergency response for mechanical failures. We show up, diagnose, and resolve the issue fast.',p:[
+  {t:'No-heat call after hours',img:'night',sub:'Commercial roof, winter night',fac:'Commercial',scope:'Diagnose and restore heat',sys:'Rooftop unit',d:'When the heat goes out on a Wisconsin winter night, the call gets answered.'}]}
+];
+const all=[];CATS.forEach(c=>c.p.forEach(p=>{p.cat=c;all.push(p)}));
+const $=s=>document.querySelector(s);
+const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+$('#idx').innerHTML=CATS.map((c,i)=>`<a href="#${c.id}"><span class="mono">0${i+1}</span><b>${c.name}</b></a>`).join('');
+$('#rail').innerHTML=CATS.map(c=>`<a href="#${c.id}">${c.name}</a>`).join('');
+$('#sys').innerHTML=CATS.map(c=>`<option>${c.name}</option>`).join('')+'<option>Other</option>';
+$('#cats').innerHTML=CATS.map((c,i)=>`<section class="cat" id="${c.id}"><div class="wrap">
+ <div class="cat-h rv"><div class="num">0${i+1}</div><div><div class="eyebrow mono">Portfolio</div><h2 style="margin-top:12px">${c.name}</h2><p>${c.desc}</p></div><div class="cnt mono">${c.p.length} project${c.p.length>1?'s':''}</div></div>
+ <div class="grid n${c.p.length}">${c.p.map(p=>`<button class="pc rv" data-i="${all.indexOf(p)}"><img src="img/${p.img}.jpg" alt="${p.t}" loading="lazy"><div class="in"><div><span class="tag mono">${c.name}</span><h3>${p.t}</h3><div class="sub">${p.sub}</div></div><span class="go">${arrow}</span></div></button>`).join('')}</div>
+</div></section>`).join('');
+
+const dlg=$('#dlg');let cur=0;
+function open(i){cur=(i+all.length)%all.length;const p=all[cur];
+ $('#d-img').src='img/'+p.img+'.jpg';$('#d-img').alt=p.t;$('#d-cat').textContent=p.cat.name;$('#d-title').textContent=p.t;$('#d-desc').textContent=p.d;
+ $('#d-dl').innerHTML=[['Facility',p.fac],['Systems',p.sys],['Scope',p.scope],['Location','Southeastern Wisconsin']].map(([a,b])=>`<dt class="mono">${a}</dt><dd>${b}</dd>`).join('');
+ if(!dlg.open)dlg.showModal();}
+document.querySelectorAll('.pc').forEach(b=>b.onclick=()=>open(+b.dataset.i));
+$('#x').onclick=()=>dlg.close();$('#next').onclick=()=>open(cur+1);$('#prev').onclick=()=>open(cur-1);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowRight')open(cur+1);if(e.key==='ArrowLeft')open(cur-1)});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const rl=[...document.querySelectorAll('#rail a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){rl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));const a=rl.find(a=>a.classList.contains('on'));a&&a.scrollIntoView({block:'nearest',inline:'center'})}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.cat').forEach(s=>so.observe(s));
+
+$('#bid').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);
+ const body=`Company: ${f.get('company')}\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nEmail: ${f.get('email')}\nSystem: ${f.get('system')}\n\n${f.get('details')}`;
+ location.href='mailto:info@novamechanicalwi.com?subject='+encodeURIComponent('Project inquiry: '+f.get('company'))+'&body='+encodeURIComponent(body);});
+</script>
+</body>
+</html>
